@@ -33,13 +33,8 @@ The repository contains the following key files and folders:
 ### Google Colab
 
 To run this project on Google Colab:
-1. Open [problems.ipynb](problems.ipynb) in Google Colab.
-2. Ensure the `data/iris.csv` file is accessible, or let the notebook download it automatically.
-3. Install the required dependencies by running:
-   ```python
-   !pip install -r requirements.txt
-   ```
-4. Execute the notebook cells sequentially to perform the analysis.
+1. Open [problems.ipynb](problems.ipynb) in Google Colab  [here](https://colab.research.google.com/github/clydewatts1/PDFA_Applied_Statistics_Project/blob/main/problems.ipynb).
+2. Execute the notebook cells sequentially to perform the analysis.
 
 ### Local Setup
 
