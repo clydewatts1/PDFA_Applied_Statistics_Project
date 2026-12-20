@@ -8,7 +8,11 @@ This repository [https://github.com/clydewatts1/PDFA_Applied_Statistics_Project]
 
 ## Overview
 
-This project and associated notebook answers the questions in the [Assessment Brief](roughwork/assessments.md) on the iris dataset applying various statistical methods including distributions, correlation, t-tests, and ANOVA.
+This project applies the statistical methods taught in the Applied Statistics module to the Iris dataset, answering the questions in the [Assessment Brief](roughwork/assessments.md). A central theme across the notebook is how different statistical methods and groupings impact the interpretation of the same data:
+
+- **Distributions (Problem 1):** Comparing overall vs. per-species petal length distributions against a normal model (with Shapiro–Wilk normality testing).
+- **Correlation (Problem 2):** Examining how strong overall correlation differs from within-species correlation between petal length and width.
+- **Hypothesis Testing (Problems 3 & 4):** Contrasting pairwise Welch's t-tests with one-way ANOVA (and Tukey's HSD) to show how multiple comparisons affect Type I error risk.
 
 Course repository: [https://github.com/ianmcloughlin/applied-statistics](https://github.com/ianmcloughlin/applied-statistics)
 
@@ -98,9 +102,40 @@ Programme: Higher Diploma in Science in Computing in Data Analytics
 Course: Principles of Applied Statistics
 Lecturer: Dr Ian McLoughlin  
 
+## References
+
+### Dataset
+- [Iris Dataset (Seaborn CSV)](https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv)
+
+### Problem 1: Exploring Petal Length
+- [Seaborn `histplot` Documentation](https://seaborn.pydata.org/generated/seaborn.histplot.html)
+- [Exploratory Data Analysis on Iris Dataset — GeeksforGeeks](https://www.geeksforgeeks.org/data-analysis/exploratory-data-analysis-on-iris-dataset/)
+- [Normal Distribution — Wikipedia](https://en.wikipedia.org/wiki/Normal_distribution)
+- [Shapiro–Wilk Test — Wikipedia](https://en.wikipedia.org/wiki/Shapiro%E2%80%93Wilk_test)
+- [SciPy `scipy.stats.shapiro` Documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.shapiro.html)
+
+### Problem 2: Correlation Between Petal Length and Petal Width
+- [Pearson Correlation Coefficient — Wikipedia](https://en.wikipedia.org/wiki/Pearson_correlation_coefficient)
+- [SciPy `scipy.stats.pearsonr` Documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.pearsonr.html)
+- [Restriction of Range (Statistical Conclusion Validity) — Wikipedia](https://en.wikipedia.org/wiki/Statistical_conclusion_validity#Restriction_of_range)
+- [Simpson's Paradox — Wikipedia](https://en.wikipedia.org/wiki/Simpson's_paradox)
+
+### Problem 3: Comparing Species Using t-Tests
+- [Student's t-test — Wikipedia](https://en.wikipedia.org/wiki/Student%27s_t-test)
+- [SciPy `scipy.stats.t` Documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.t.html#scipy.stats.t)
+- [Seaborn `stripplot` Documentation](https://seaborn.pydata.org/generated/seaborn.stripplot.html)
+- [Effect Size Table — Statistics Fundamentals](https://statisticsfundamentals.com/tables/effect-size-table/)
+
+### Problem 4: Comparing the Species Using ANOVA
+- [ANOVA — Qualtrics](https://www.qualtrics.com/articles/strategy-research/anova/)
+- [SciPy `scipy.stats.f_oneway` Documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.f_oneway.html)
+- [How to Perform a One-Way ANOVA in Python — GeeksforGeeks](https://www.geeksforgeeks.org/python/how-to-perform-a-one-way-anova-in-python/)
+- [Analysis of Variance — Wikipedia](https://en.wikipedia.org/wiki/Analysis_of_variance)
+- [Family-wise Error Rate — Wikipedia](https://en.wikipedia.org/wiki/Family-wise_error_rate)
+
 ## Notes
 
 AI Usage: 
-The author is a heavy user of AI agentic software factory methodologies and tools in his work.
+The author is a heavy user of AI agentic software factory methodologies and tools in his work. The author did not rely solely on AI for the project but used it to assist with code suggestions, completions, and other development tasks as per agents.m methodologies. The AI tools were used to enhance productivity and ensure code quality, but all final decisions and implementations were made by the author.
 - Gemini Antigravity (used for code suggestions and completions)
 - GitHub Copilot (used for code suggestions and completions)
