@@ -3,7 +3,7 @@
 Author : Clyde Watts
 Date   : 2026-09-09
 
-This repository [https://github.com/clydewatts1/PDFA_Applied_Statistics_Project] is a container for problems associated with Applied Statistics Module. It applies a number of statistical methods on the iris dataset using Jupyter notebooks, as documented in [problems.ipynb](problems.ipynb)
+This repository [https://github.com/clydewatts1/PDFA_Applied_Statistics_Project](https://github.com/clydewatts1/PDFA_Applied_Statistics_Project) is a container for problems associated with Applied Statistics Module. It applies a number of statistical methods on the iris dataset using Jupyter notebooks, as documented in [problems.ipynb](problems.ipynb)
 
 
 ## Overview
@@ -78,7 +78,7 @@ To run this project in VS Code:
 ## Data
 
 The Iris dataset is a classic dataset used for demonstrating statistical analysis and machine learning techniques. It contains features associated with 3 species of Iris flowers: setosa, versicolor, and virginica.
-The dataset is stored in `data/iris.csv`, with an automatic download fallback built into the notebook if the local file isn't found. The original source of the dataset can be found [here](https://archive.ics.uci.edu/ml/datasets/iris).
+The dataset is stored in `data/iris.csv`, with an automatic download fallback built into the notebook if the local file isn't found. The original source of the dataset can be found [here](https://archive.ics.uci.edu/dataset/53/iris).
 
 
 ## Tools Used
@@ -106,6 +106,7 @@ Lecturer: Dr Ian McLoughlin
 
 ### Dataset
 - [Iris Dataset (Seaborn CSV)](https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv)
+- [UCI Machine Learning Repository — Iris Dataset](https://archive.ics.uci.edu/dataset/53/iris)
 
 ### Problem 1: Exploring Petal Length
 - [Seaborn `histplot` Documentation](https://seaborn.pydata.org/generated/seaborn.histplot.html)
@@ -118,17 +119,18 @@ Lecturer: Dr Ian McLoughlin
 - [Pearson Correlation Coefficient — Wikipedia](https://en.wikipedia.org/wiki/Pearson_correlation_coefficient)
 - [SciPy `scipy.stats.pearsonr` Documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.pearsonr.html)
 - [Restriction of Range (Statistical Conclusion Validity) — Wikipedia](https://en.wikipedia.org/wiki/Statistical_conclusion_validity#Restriction_of_range)
-- [Simpson's Paradox — Wikipedia](https://en.wikipedia.org/wiki/Simpson's_paradox)
+- [Simpson's Paradox — Wikipedia](https://en.wikipedia.org/wiki/Simpson%27s_paradox)
 
 ### Problem 3: Comparing Species Using t-Tests
 - [Student's t-test — Wikipedia](https://en.wikipedia.org/wiki/Student%27s_t-test)
-- [SciPy `scipy.stats.t` Documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.t.html#scipy.stats.t)
+- [Welch's t-test — Wikipedia](https://en.wikipedia.org/wiki/Welch%27s_t-test)
+- [SciPy `scipy.stats.ttest_ind` Documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html)
 - [Seaborn `stripplot` Documentation](https://seaborn.pydata.org/generated/seaborn.stripplot.html)
-- [Effect Size Table — Statistics Fundamentals](https://statisticsfundamentals.com/tables/effect-size-table/)
 
 ### Problem 4: Comparing the Species Using ANOVA
 - [ANOVA — Qualtrics](https://www.qualtrics.com/articles/strategy-research/anova/)
 - [SciPy `scipy.stats.f_oneway` Documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.f_oneway.html)
+- [SciPy `scipy.stats.tukey_hsd` Documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.tukey_hsd.html)
 - [How to Perform a One-Way ANOVA in Python — GeeksforGeeks](https://www.geeksforgeeks.org/python/how-to-perform-a-one-way-anova-in-python/)
 - [Analysis of Variance — Wikipedia](https://en.wikipedia.org/wiki/Analysis_of_variance)
 - [Family-wise Error Rate — Wikipedia](https://en.wikipedia.org/wiki/Family-wise_error_rate)
